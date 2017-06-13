@@ -3,9 +3,10 @@ Welcome to the babel wiki!
 Here you will find user documentation for the Babel software program.  In the meantime, please enjoy this sample man page.
 
 **SYNOPSIS**
-    babel [OPTION...] GRAMMAR_FILE
+`    babel [OPTION...] GRAMMAR_FILE`
 
 **OPTIONS**
+```
   -h         --help          Display help and usage information.
   -n N                       Generate N different sequences; essentially this option is the same as running the
                              program N times in sequence, but more efficient.
@@ -17,4 +18,4 @@ Here you will find user documentation for the Babel software program.  In the me
                              make a derivation.  You may choose to use any variable in the CFG as the starting
                              symbol.
   -v         --version       Display version information.
-
+```
